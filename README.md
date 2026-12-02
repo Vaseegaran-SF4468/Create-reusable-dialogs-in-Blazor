@@ -35,19 +35,22 @@ This sample demonstrates how to create reusable dialog functionality in a Blazor
 
 **Visual Studio Code**
 
-1. Open the repository folder in Visual Studio Code.
-2. Open a terminal and navigate to the project directory.
+1. Open the cloned repository folder in Visual Studio Code.
+2. Open the integrated terminal.
+3. Ensure you are in the repository root directory, where the `CreateReusableDialog.csproj` file is located.
+4. Restore project dependencies:
 
 ```bash
 dotnet restore
+```
+
+5. Run the application:
+
+```bash
 dotnet run
 ```
 
-3. Open the local URL displayed in the terminal after the application starts.
-
-## Project Structure
-
-`Pages/Index.razor` - Primary sample page demonstrating dialog service usage. Injects `SfDialogService`, renders an `SfButton`, calls `DialogService.AlertAsync("10% of battery remaining", "Low Battery")`, and updates a status message after the alert dialog is closed.
+6. Open the URL displayed in the terminal after the application starts.
 
 ## Support and Feedback
 
